@@ -1,0 +1,26 @@
+# ROS 2 workspace artifacts
+build/
+install/
+log/
+
+# ROS 2 build files
+**/build/
+**/install/
+**/log/
+
+# Editors & OS junk
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
